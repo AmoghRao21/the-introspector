@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://dab27xv1l1cnd"]
+
+[ext_resource type="Script" uid="uid://2sg66r07oq8o" path="res://scripts/memory_fragment.gd" id="1_i8mg3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1l7mq"]
+size = Vector2(44, 50)
+
+[node name="MemoryFragment" type="Area2D"]
+collision_mask = 4
+script = ExtResource("1_i8mg3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(12, 15)
+shape = SubResource("RectangleShape2D_1l7mq")
+
+[node name="Label" type="Label" parent="."]
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Press E to Remember"
+horizontal_alignment = 1
+vertical_alignment = 1

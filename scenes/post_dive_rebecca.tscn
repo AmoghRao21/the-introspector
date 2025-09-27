@@ -1,0 +1,14 @@
+[gd_scene load_steps=5 format=3 uid="uid://bnslj1d73j6of"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_t8a07"]
+[ext_resource type="Texture2D" uid="uid://bl3y8d4ant1fn" path="res://assets/images/interrogate_rebecca.png" id="2_8rhev"]
+[ext_resource type="AudioStream" uid="uid://04ihy742na68" path="res://assets/audios/pdrd.mp3" id="3_65nvv"]
+[ext_resource type="AudioStream" uid="uid://dxly73pmgpypa" path="res://assets/audios/pdrr.mp3" id="4_cp66e"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_t8a07")]
+background_image = ExtResource("2_8rhev")
+line_1_text = "\"Your mind is a maze, Rebecca. I navigated the playgrounds and the dark forests. I found the memory you locked away... The one with the pill bottles.\""
+line_1_voiceover = ExtResource("3_65nvv")
+line_2_text = "\"Pill bottles...? I... I don't know what you're talking about. I loved him. I would never... It's all just a blur. I can't remember anything.\""
+line_2_voiceover = ExtResource("4_cp66e")
+next_scene_path = "res://scenes/living_room_hub.tscn"

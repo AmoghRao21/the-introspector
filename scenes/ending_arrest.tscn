@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjjp02bn11qji"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_egfen"]
+[ext_resource type="Texture2D" uid="uid://d0mf7lu5fc8wa" path="res://assets/images/final_margaret.png" id="2_l05ui"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_egfen")]
+background_image = ExtResource("2_l05ui")
+line_1_text = " \"The evidence is clear. Rebecca administered the fatal dose. It may have been an accident, but it's negligent homicide. We're processing her now.\""
+line_2_text = "\"No... you don't understand. You can't. She didn't kill him. He was already gone... I helped him. He was sick... so sick. I just... locked the door. It was all I had to do.\""
+
+[node name="CaptionLabel" parent="CanvasLayer/Panel" index="0"]
+offset_left = 5.0
+offset_top = -79.0
+offset_right = 1156.0
+offset_bottom = -36.0

@@ -1,0 +1,100 @@
+[gd_scene load_steps=14 format=3 uid="uid://b8t5prd2o8wxh"]
+
+[ext_resource type="Script" uid="uid://cse3i82upvfvr" path="res://scripts/mind_dive_player.gd" id="1_52v5p"]
+[ext_resource type="Texture2D" uid="uid://bvtg6hylaupfs" path="res://assets/images/Character_Idle.png" id="1_m3eld"]
+[ext_resource type="Texture2D" uid="uid://bllg4daornrf7" path="res://assets/images/Character_Walk.png" id="2_2fffu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fffu"]
+atlas = ExtResource("1_m3eld")
+region = Rect2(0, 48, 40, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52v5p"]
+atlas = ExtResource("1_m3eld")
+region = Rect2(40, 48, 40, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v3d4u"]
+atlas = ExtResource("1_m3eld")
+region = Rect2(80, 48, 40, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8ga3"]
+atlas = ExtResource("1_m3eld")
+region = Rect2(120, 48, 40, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ymwc0"]
+atlas = ExtResource("2_2fffu")
+region = Rect2(0, 48, 40, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m1y6k"]
+atlas = ExtResource("2_2fffu")
+region = Rect2(40, 48, 40, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mk7wi"]
+atlas = ExtResource("2_2fffu")
+region = Rect2(80, 48, 40, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fdwba"]
+atlas = ExtResource("2_2fffu")
+region = Rect2(120, 48, 40, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ymwc0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fffu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52v5p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v3d4u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8ga3")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ymwc0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m1y6k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mk7wi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fdwba")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_m1y6k"]
+radius = 7.0
+height = 28.0
+
+[node name="MindDivePlayer" type="CharacterBody2D" groups=["player"]]
+collision_layer = 4
+collision_mask = 4
+platform_wall_layers = 4
+script = ExtResource("1_52v5p")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(10, -37)
+scale = Vector2(0.85, 0.7)
+sprite_frames = SubResource("SpriteFrames_ymwc0")
+animation = &"run"
+frame_progress = 0.9039857
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(27, -20)
+shape = SubResource("CapsuleShape2D_m1y6k")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(26, -19)
+zoom = Vector2(4, 4)

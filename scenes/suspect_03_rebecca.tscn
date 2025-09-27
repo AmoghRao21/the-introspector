@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://0vjb6dabebca"]
+
+[ext_resource type="PackedScene" uid="uid://de72wufvo1p4" path="res://scenes/suspect_profile.tscn" id="1_8gled"]
+[ext_resource type="Texture2D" uid="uid://cew1yvsafd4rs" path="res://assets/images/suspect3.png" id="2_adynk"]
+[ext_resource type="AudioStream" uid="uid://bcyhugd4ban1a" path="res://assets/audios/suspect3.mp3" id="3_adynk"]
+
+[node name="SuspectProfile" instance=ExtResource("1_8gled")]
+suspect_name = "Ms. Rebecca"
+suspect_image = ExtResource("2_adynk")
+suspect_info_text = "Daughter of the victim
+19yrs
+5'4\""
+voiceover_stream = ExtResource("3_adynk")
+next_scene_path = "res://scenes/living_room_hub.tscn"

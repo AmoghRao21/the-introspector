@@ -1,0 +1,59 @@
+[gd_scene load_steps=9 format=3 uid="uid://y6sna6o4y4l1"]
+
+[ext_resource type="Script" uid="uid://r3qnvkxmeoq1" path="res://scenes/memory_fragments.gd" id="1_hgnhb"]
+[ext_resource type="Texture2D" uid="uid://c8nkyyqewbbus" path="res://assets/images/ChatGPT Image Sep 27, 2025, 04_45_46 AM.png" id="2_vigie"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vigie"]
+height = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6811w"]
+atlas = ExtResource("2_vigie")
+region = Rect2(0, 0, 353, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58137"]
+atlas = ExtResource("2_vigie")
+region = Rect2(353, 0, 353, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gb76p"]
+atlas = ExtResource("2_vigie")
+region = Rect2(706, 0, 353, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgcms"]
+atlas = ExtResource("2_vigie")
+region = Rect2(1059, 0, 353, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iihar"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6811w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_58137")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gb76p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pgcms")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="memory fragments" type="Area2D"]
+script = ExtResource("1_hgnhb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(23, 14)
+shape = SubResource("CapsuleShape2D_vigie")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprite2D"]
+position = Vector2(22.500002, 16.5)
+scale = Vector2(0.06515581, 0.02832031)
+sprite_frames = SubResource("SpriteFrames_iihar")
+autoplay = "default"
+frame_progress = 0.5990938

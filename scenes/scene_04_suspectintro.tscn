@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://cm1tropevbrud"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_yo0j6"]
+[ext_resource type="Texture2D" uid="uid://dchq4063fwdo5" path="res://assets/images/scene4.png" id="2_yhw3w"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_yo0j6")]
+background_image = ExtResource("2_yhw3w")
+line_1_text = "With the physical evidence logged, it was time to face the living. The family was gathered in the living room, a perfect portrait of grief and deception. Now, the real work begins."
+next_scene_path = "res://scenes/suspect_01_margaret.tscn"

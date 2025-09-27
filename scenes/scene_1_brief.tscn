@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://bcwm14sh5u2b0"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_kyaw8"]
+[ext_resource type="Texture2D" uid="uid://bohf4ut1fng7b" path="res://assets/images/scene1.png" id="2_1ifyu"]
+[ext_resource type="AudioStream" uid="uid://xj7mmje80vwg" path="res://assets/audios/scene1.mp3" id="3_5hvig"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_kyaw8")]
+background_image = ExtResource("2_1ifyu")
+line_1_text = "The call came in at 2 AM. A locked-room murder at the crest of old money hill. The victim, a wealthy philanthropist. Three family members, three suspects, a mansion full of secrets."
+line_1_voiceover = ExtResource("3_5hvig")
+next_scene_path = "res://scenes/scene_2_arrival.tscn"
+
+[node name="CaptionLabel" parent="CanvasLayer/Panel" index="0"]
+theme_override_colors/default_color = Color(0.91764706, 0.8784314, 0.8352941, 1)
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+theme_override_font_sizes/bold_italics_font_size = 24
+theme_override_font_sizes/italics_font_size = 24
+theme_override_font_sizes/mono_font_size = 24

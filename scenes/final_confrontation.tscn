@@ -1,0 +1,53 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkba42vkh7eh4"]
+
+[ext_resource type="Script" uid="uid://dw5dfjiqb5rfx" path="res://scripts/final_confrontation.gd" id="1_qfoja"]
+
+[node name="FinalConfrontation" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qfoja")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(1000, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "\"The picture is clear. Margaret knew of the affair, Thomas was stealing money, but it was Rebecca who administered the fatal dose, even if by accident. What is the right call?\""
+autowrap_mode = 3
+
+[node name="ChoiceButton1" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Arrest Rebecca for negligent homicide."
+
+[node name="ChoiceButton2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Rule it an accident. Let the family heal."
+
+[node name="ChoiceButton3" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Recommend therapy to help Rebecca recover the memory."

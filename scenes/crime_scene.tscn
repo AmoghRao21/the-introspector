@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3 uid="uid://bfhrv3153nmi4"]
+
+[ext_resource type="Script" uid="uid://b1n7xist5itew" path="res://scripts/crime_scene.gd" id="1_i4i35"]
+[ext_resource type="Texture2D" uid="uid://swljtq1b54wg" path="res://assets/images/crime scene.png" id="1_n54lc"]
+[ext_resource type="PackedScene" uid="uid://dd3em3sfpe2kj" path="res://scenes/clue.tscn" id="2_giah3"]
+
+[node name="CrimeScene" type="Node2D"]
+script = ExtResource("1_i4i35")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(571, 320)
+
+[node name="TextureRect" type="Sprite2D" parent="."]
+scale = Vector2(0.59947914, 0.6074074)
+texture = ExtResource("1_n54lc")
+centered = false
+
+[node name="Clue" parent="." groups=["clues"] instance=ExtResource("2_giah3")]
+position = Vector2(884, 229)
+clue_description = "\"Bloodstains, Did not try to clean them.\""
+
+[node name="Clue2" parent="." groups=["clues"] instance=ExtResource("2_giah3")]
+position = Vector2(394, 52)
+clue_description = "\"Journal, Ahh.. Nothing Interesting\""
+
+[node name="Clue3" parent="." groups=["clues"] instance=ExtResource("2_giah3")]
+position = Vector2(158, 288)
+clue_description = "\"Fingerprint One, Matches to Margaret's. May be buttoning his coat\""
+
+[node name="Clue5" parent="." groups=["clues"] instance=ExtResource("2_giah3")]
+position = Vector2(634, 245)
+clue_description = "\"This is victim's itself. May be correcting his necktie.\""
+
+[node name="Clue6" parent="." groups=["clues"] instance=ExtResource("2_giah3")]
+position = Vector2(793, 137)
+clue_description = "\"Rebecca, Daughter of the victim.\""
+
+[node name="Clue4" parent="." groups=["clues"] instance=ExtResource("2_giah3")]
+position = Vector2(585, 563)
+clue_description = "\"This one is also Margaret's. Logically it should be.\""

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://ba1qu874wrudp"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_tbjp2"]
+[ext_resource type="Texture2D" uid="uid://ccw2t15yqukfb" path="res://assets/images/ending_therapy.png" id="2_qp8tx"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_tbjp2")]
+background_image = ExtResource("2_qp8tx")
+line_1_text = "\"And what do you see now, Rebecca? In that memory?\""
+line_2_text = "\"I see my father. He's holding my hand. He isn't choking... he's smiling. He tells me he's sorry. He tells me to forgive Mom, that she was just being strong for him. He says... he says he's just... tired. And then... I watch him close his eyes.\""
+
+[node name="CaptionLabel" parent="CanvasLayer/Panel" index="0"]
+offset_left = -1.0
+offset_top = -82.0
+offset_right = 1150.0
+offset_bottom = -39.0

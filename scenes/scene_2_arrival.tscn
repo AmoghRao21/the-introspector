@@ -1,0 +1,11 @@
+[gd_scene load_steps=4 format=3 uid="uid://2f0bjb85eyfc"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_a7add"]
+[ext_resource type="Texture2D" uid="uid://d16j8ndtm58pl" path="res://assets/images/scene2.png" id="2_5emk6"]
+[ext_resource type="AudioStream" uid="uid://sfnlmlbcowdn" path="res://assets/audios/scene2.mp3" id="3_yw3te"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_a7add")]
+background_image = ExtResource("2_5emk6")
+line_1_text = "I arrived at the family's stately mansion. The air was thick with the kind of tension you could taste, bitter and old. Every window looked like an eye holding back a confession."
+line_1_voiceover = ExtResource("3_yw3te")
+next_scene_path = "res://scenes/scene_3_investigate.tscn"

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://b80putvhlrh38"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_8cs8e"]
+[ext_resource type="Texture2D" uid="uid://bp6fwm3vclq56" path="res://assets/images/final_accident.png" id="2_dkvxm"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_8cs8e")]
+background_image = ExtResource("2_dkvxm")
+line_1_text = "\"I closed the case. The official report reads 'accidental death.' Sometimes, the truth only creates more victims. I hope they find some peace.\""
+line_2_text = "\"He said... he said 'I'm proud of you' right before I gave him the pills, Mom. He wasn't scared. He looked... calm. Why would he say that if he was having a heart attack?\""

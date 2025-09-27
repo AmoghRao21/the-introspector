@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8dht282pqw3r"]
+
+[ext_resource type="PackedScene" uid="uid://de72wufvo1p4" path="res://scenes/suspect_profile.tscn" id="1_c13qt"]
+[ext_resource type="Texture2D" uid="uid://cwvlxgwyysald" path="res://assets/images/suspect1.png" id="2_fm2y7"]
+[ext_resource type="AudioStream" uid="uid://c4dumydmb6kn1" path="res://assets/audios/suspect1.mp3" id="3_fqau2"]
+
+[node name="SuspectProfile" instance=ExtResource("1_c13qt")]
+suspect_name = "Mrs. Margaret"
+suspect_image = ExtResource("2_fm2y7")
+suspect_info_text = "Wife of Victim
+34yrs Old
+5'6\""
+voiceover_stream = ExtResource("3_fqau2")
+next_scene_path = "res://scenes/suspect_02_thomas.tscn"

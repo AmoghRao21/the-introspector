@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://hw8o71mf3w6h"]
+
+[ext_resource type="PackedScene" uid="uid://de72wufvo1p4" path="res://scenes/suspect_profile.tscn" id="1_xca4e"]
+[ext_resource type="Texture2D" uid="uid://hf03tucrtu4b" path="res://assets/images/suspect2.png" id="2_mpe16"]
+[ext_resource type="AudioStream" uid="uid://dc06jux6axcy" path="res://assets/audios/suspect2.mp3" id="3_2cl74"]
+
+[node name="SuspectProfile" instance=ExtResource("1_xca4e")]
+suspect_name = "Mr. Thomas"
+suspect_image = ExtResource("2_mpe16")
+suspect_info_text = "Business Partner of the victim.
+41yrs
+5'7\""
+voiceover_stream = ExtResource("3_2cl74")
+next_scene_path = "res://scenes/suspect_03_rebecca.tscn"

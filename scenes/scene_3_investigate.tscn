@@ -1,0 +1,11 @@
+[gd_scene load_steps=4 format=3 uid="uid://csv88l1vuq26v"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_5dx03"]
+[ext_resource type="Texture2D" uid="uid://cqbq44kebpbxg" path="res://assets/images/scene3.png" id="2_xcpj5"]
+[ext_resource type="AudioStream" uid="uid://c61nqhwj22yio" path="res://assets/audios/scene3.mp3" id="3_ukuc2"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_5dx03")]
+background_image = ExtResource("2_xcpj5")
+line_1_text = "The room was pristine, almost sterile, a stark contrast to the violence of the act. My gut told me the silence was screaming. First things first: find the physical clues. The room has a story to tell."
+line_1_voiceover = ExtResource("3_ukuc2")
+next_scene_path = "res://scenes/crime_scene.tscn"

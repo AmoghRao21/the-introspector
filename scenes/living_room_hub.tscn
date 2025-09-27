@@ -1,0 +1,62 @@
+[gd_scene load_steps=6 format=3 uid="uid://du3fhuiqsry6f"]
+
+[ext_resource type="Script" uid="uid://dbi6rwn2v1tyx" path="res://scripts/living_room_hub.gd" id="1_3uk15"]
+[ext_resource type="Texture2D" uid="uid://dpgcm6dchgn21" path="res://assets/images/bg2.png" id="1_nupgh"]
+[ext_resource type="PackedScene" uid="uid://ddfrxbjbdl2jt" path="res://scenes/suspect_hotspot.tscn" id="3_d5qx4"]
+[ext_resource type="FontFile" uid="uid://b2hr2lrfdoxaw" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="4_r8ct6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_huw7p"]
+bg_color = Color(0, 0, 0, 0.62352943)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="LivingRoomHub" type="Node2D"]
+script = ExtResource("1_3uk15")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = -10
+scale = Vector2(0.6, 0.59814817)
+texture = ExtResource("1_nupgh")
+centered = false
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 321)
+
+[node name="SuspectHotspot" parent="." instance=ExtResource("3_d5qx4")]
+position = Vector2(94, 333)
+scale = Vector2(2, 2.2)
+mind_dive_scene_path = "res://scenes/margret_mind.tscn"
+
+[node name="SuspectHotspot2" parent="." instance=ExtResource("3_d5qx4")]
+position = Vector2(432, 340)
+scale = Vector2(3, 2.2)
+mind_dive_scene_path = "res://scenes/Thomas.tscn"
+
+[node name="SuspectHotspot3" parent="." instance=ExtResource("3_d5qx4")]
+position = Vector2(875, 322)
+scale = Vector2(2.3, 2.3)
+mind_dive_scene_path = "res://scenes/rebecca_mind.tscn"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="CanvasLayer"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 143.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_huw7p")
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 300.0
+theme_override_colors/font_color = Color(0.96862745, 0.62352943, 0, 1)
+theme_override_fonts/font = ExtResource("4_r8ct6")
+theme_override_font_sizes/font_size = 62
+text = "Whose mind do you want to dive into?
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1

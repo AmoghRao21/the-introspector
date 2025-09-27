@@ -1,0 +1,14 @@
+[gd_scene load_steps=5 format=3 uid="uid://diff3377fiiy8"]
+
+[ext_resource type="PackedScene" uid="uid://by8ap1qcn27ib" path="res://scenes/cut_scene_player.tscn" id="1_xqnx6"]
+[ext_resource type="Texture2D" uid="uid://by26f4vlch30g" path="res://assets/images/interrofate_thomas.png" id="2_ydco4"]
+[ext_resource type="AudioStream" uid="uid://caauydj7dpt58" path="res://assets/audios/pdtd.mp3" id="3_5ape4"]
+[ext_resource type="AudioStream" uid="uid://dej81ry6fs1tu" path="res://assets/audios/pdtt.mp3" id="4_rxoj0"]
+
+[node name="CutScenePlayer" instance=ExtResource("1_xqnx6")]
+background_image = ExtResource("2_ydco4")
+line_1_text = "\"Your mind is a house of cards, Thomas. I walked the path of your doctored ledgers. I felt the burn of your guilt. He found out you were stealing, didn't he?\""
+line_1_voiceover = ExtResource("3_5ape4")
+line_2_text = "\"Yes! Okay, yes! I took it! He was going to ruin me. But I didn't kill him, I swear! Check the bank records... I was at the downtown branch when he died, desperately trying to put the money back!\""
+line_2_voiceover = ExtResource("4_rxoj0")
+next_scene_path = "res://scenes/living_room_hub.tscn"

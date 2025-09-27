@@ -1,0 +1,27 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Margret"
+run/main_scene="uid://8uh58g5cyvbh"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://icon.svg"
+
+[layer_names]
+
+2d_physics/layer_1="background"
+2d_physics/layer_2="ground"
+2d_physics/layer_3="foreground"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.65546787, 0.67190886, 0.88317466, 1)

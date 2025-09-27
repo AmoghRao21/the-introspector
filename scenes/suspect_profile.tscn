@@ -1,0 +1,92 @@
+[gd_scene load_steps=7 format=3 uid="uid://de72wufvo1p4"]
+
+[ext_resource type="Script" uid="uid://dmttb5vu2hk63" path="res://scripts/suspect_profile.gd" id="1_isgkp"]
+[ext_resource type="Texture2D" uid="uid://c6swxsdx3gwed" path="res://assets/images/bg.png" id="2_ryn8k"]
+[ext_resource type="Shader" uid="uid://d2oosofdvr1he" path="res://scripts/psychic_glitch.gdshader" id="2_ttiym"]
+[ext_resource type="FontFile" uid="uid://b2hr2lrfdoxaw" path="res://assets/fonts/RobotoSlab-VariableFont_wght.ttf" id="3_tp0s8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bs48o"]
+shader = ExtResource("2_ttiym")
+shader_parameter/aberration_amount = 0.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ryn8k"]
+bg_color = Color(0, 0, 0, 0.44313726)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.3137255, 0.23137255, 0.08235294, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="SuspectProfile" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_isgkp")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(0.45882353, 0.45882353, 0.45882353, 1)
+material = SubResource("ShaderMaterial_bs48o")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ryn8k")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_ryn8k")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/PanelContainer"]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="HBoxContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_tp0s8")
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="InfoLabel" type="RichTextLabel" parent="HBoxContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 5
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -187.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Press SPACE to continue"
+
+[node name="VoiceoverPlayer" type="AudioStreamPlayer2D" parent="."]
